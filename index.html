@@ -3,260 +3,263 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    
-    <!-- سئو و تنظیمات گوگل -->
-    <title>لجند سی‌پی | Legend CP - فروش مستقیم سی‌پی کالاف دیوتی</title>
-    <meta name="description" content="خرید سریع و مطمئن سی‌پی کالاف دیوتی موبایل با بهترین قیمت در فروشگاه آنلاین لجند سی‌پی.">
-
-    <!-- تنظیمات نمایش در تلگرام -->
-    <meta property="og:type" content="website">
-    <meta property="og:title" content="لجند سی‌پی | Legend CP">
-    <meta property="og:description" content="بهترین قیمت و سریع‌ترین زمان تحویل سی‌پی کالاف دیوتی موبایل">
-    <meta property="og:image" content="https://github.com/gugjcjsgh.github.io/legend-cp/raw/refs/heads/main/vira-89890091841891.png.png">
-
-    <!-- استایل نئونی دکمه -->
-    <style>
-        .btn-telegram {
-            display: inline-block;
-            padding: 14px 24px;
-            background: #071a35;
-            color: #00d2ff;
-            text-decoration: none;
-            font-weight: bold;
-            border: 2px solid #00d2ff;
-            border-radius: 14px;
-            box-shadow: 0 0 12px #00d2ff66;
-            transition: 0.25s;
-            text-align: center;
-            margin: 15px 0;
-        }
-
-        .btn-telegram:hover {
-            background: #00aaff;
-            color: #06101f;
-            box-shadow: 0 0 24px #00d2ff;
-            transform: translateY(-2px);
-        }
-    </style>
-</head>
-<body>
-</head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Legend CP | مرکز رسمی خرید سی‌پی</title>
+    <title>Legend CP | فروشگاه سی‌پی کالاف دیوتی</title>
     <style>
         :root {
-            --primary-color: #f39c12;
-            --bg-color: #0d0d0d;
-            --card-bg: #1a1a1a;
-            --text-color: #ffffff;
-            --accent-color: #ffD700;
+            --primary-blue: #00d4ff;
+            --primary-purple: #bc13fe;
+            --dark-bg: #0a0a0a;
+            --card-bg: #161616;
         }
+
         body {
+            background-color: var(--dark-bg);
+            color: #ffffff;
+            font-family: Tahoma, Arial, sans-serif;
             margin: 0;
-            font-family: 'Tahoma', sans-serif;
-            background-color: var(--bg-color);
-            color: var(--text-color);
-            line-height: 1.8;
-        }
-        header {
-            background: rgba(0, 0, 0, 0.95);
-            padding: 15px 5%;
+            padding: 0;
             display: flex;
-            justify-content: space-between;
+            flex-direction: column;
             align-items: center;
-            border-bottom: 2px solid var(--primary-color);
-            position: sticky;
-            top: 0;
-            z-index: 1000;
         }
-        .logo {
-            font-size: 22px;
+
+        /* بنر بالای سایت - تخفیف تلگرام */
+        .promo-banner {
+            width: 90%;
+            max-width: 1200px;
+            margin: 20px auto;
+            padding: 5px;
+            background: rgba(0, 0, 0, 0.9);
+            border: 2px solid var(--primary-blue);
+            border-radius: 15px;
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 0 15px var(--primary-blue), inset 0 0 10px var(--primary-purple);
+        }
+
+        .promo-banner::before {
+            content: '';
+            position: absolute;
+            top: -50%; left: -50%; width: 200%; height: 200%;
+            background: conic-gradient(transparent, var(--primary-blue), transparent, var(--primary-purple), transparent);
+            animation: rotate 4s linear infinite;
+            z-index: 0;
+            opacity: 0.4;
+        }
+
+        @keyframes rotate { 100% { transform: rotate(360deg); } }
+
+        .promo-link {
+            position: relative;
+            z-index: 1;
+            text-decoration: none;
+            display: block;
+        }
+
+        .promo-text {
+            display: block;
+            padding: 15px;
+            font-size: 1.1rem;
             font-weight: bold;
-            color: var(--primary-color);
-        }
-        .hero {
-            padding: 40px 20px;
+            color: #fff;
+            text-shadow: 0 0 10px var(--primary-purple), 0 0 20px var(--primary-blue);
             text-align: center;
-            background: linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.8)), url('https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=1350&q=80');
-            background-size: cover;
         }
-        .hero h1 {
-            color: var(--accent-color);
-            font-size: 2rem;
-            margin-bottom: 15px;
-        }
-        .features {
-            display: flex;
-            justify-content: center;
-            gap: 15px;
-            flex-wrap: wrap;
-            padding: 20px 5%;
-            background: #141414;
-        }
-        .feature-box {
-            background: #222;
-            padding: 10px 20px;
-            border-radius: 8px;
-            font-size: 14px;
-            border: 1px solid #333;
-        }
-        .section-title {
+
+        /* هدر سایت */
+        header {
             text-align: center;
-            color: var(--primary-color);
-            margin: 40px 0 20px 0;
-            font-size: 1.8rem;
-        }
-        .product-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-            gap: 20px;
-            padding: 0 5% 40px 5%;
-        }
-        .card {
-            background: var(--card-bg);
-            border-radius: 12px;
             padding: 20px;
+            width: 100%;
+        }
+
+        h1 {
+            font-size: 3rem;
+            margin: 0;
+            background: linear-gradient(to right, var(--primary-blue), var(--primary-purple));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            text-shadow: 0 0 20px rgba(0, 212, 255, 0.5);
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1000px;
+        }
+
+        /* استایل آکاردئون (کشویی) */
+        details {
+            background: var(--card-bg);
+            margin-bottom: 15px;
+            border-radius: 10px;
             border: 1px solid #333;
-            text-align: center;
+            overflow: hidden;
             transition: 0.3s;
         }
-        .card:hover {
-            border-color: var(--primary-color);
-            transform: translateY(-5px);
+
+        details[open] {
+            border-color: var(--primary-blue);
+            box-shadow: 0 0 10px rgba(0, 212, 255, 0.2);
         }
-        .card h3 {
-            color: var(--primary-color);
-            font-size: 1.4rem;
-        }
-        .price {
+
+        summary {
+            padding: 20px;
             font-size: 1.3rem;
-            margin: 15px 0;
-            color: var(--accent-color);
-            font-weight: bold;
-        }
-        .buy-btn {
-            background: var(--primary-color);
-            color: black;
-            border: none;
-            padding: 10px 20px;
-            border-radius: 20px;
             font-weight: bold;
             cursor: pointer;
-            width: 100%;
-            font-size: 1rem;
-            text-decoration: none;
-            display: inline-block;
+            list-style: none;
+            background: #1f1f1f;
+            outline: none;
         }
-        .buy-btn:hover {
-            background: var(--accent-color);
+
+        summary::after {
+            content: ' ▼';
+            font-size: 0.8rem;
+            float: left;
+            color: var(--primary-blue);
         }
-        .payment-section {
-            background: #161616;
-            margin: 40px 5%;
-            padding: 30px;
-            border-radius: 15px;
-            border: 2px dashed var(--primary-color);
+
+        /* شبکه محصولات */
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+            gap: 15px;
+            padding: 20px;
+        }
+
+        .product-card {
+            background: #222;
+            padding: 15px;
+            border-radius: 10px;
             text-align: center;
+            border: 1px solid #333;
+            transition: 0.3s;
         }
-        .card-number {
-            font-size: 1.5rem;
-            color: var(--accent-color);
-            background: #000;
-            padding: 10px;
-            border-radius: 8px;
-            display: inline-block;
-            margin: 10px 0;
-            letter-spacing: 2px;
+
+        .product-card:hover {
+            border-color: var(--primary-purple);
+            transform: translateY(-5px);
         }
+
+        .cp-amount {
+            display: block;
+            font-size: 1.1rem;
+            font-weight: bold;
+            color: var(--primary-blue);
+            margin-bottom: 10px;
+        }
+
+        .price {
+            display: block;
+            font-size: 0.9rem;
+            color: #ccc;
+        }
+
+        /* بخش پرداخت و فوتر در پایین سایت */
         footer {
+            width: 100%;
             background: #000;
-            padding: 25px;
+            padding: 40px 20px;
+            margin-top: 50px;
             text-align: center;
-            border-top: 1px solid #222;
-            font-size: 14px;
+            border-top: 2px solid #222;
+        }
+
+        .payment-info {
+            background: #111;
+            display: inline-block;
+            padding: 20px 40px;
+            border-radius: 15px;
+            border: 1px dashed var(--primary-blue);
+            margin-bottom: 20px;
+        }
+
+        .card-number {
+            font-size: 1.4rem;
+            letter-spacing: 2px;
+            color: #fff;
+            margin: 10px 0;
+            display: block;
+        }
+
+        .account-name {
+            color: var(--primary-blue);
+            font-weight: bold;
         }
     </style>
 </head>
 <body>
 
+    <!-- تخفیف شانسی با ورود به کانال تلگرام (بالای سایت) -->
+    <div class="promo-banner">
+        <a href="https://t.me/LegendCP_Shop" target="_blank" class="promo-link">
+            <div class="promo-content">
+                <span class="promo-text">🎁 تخفیف شانسی با ورود به کانال تلگرام</span>
+            </div>
+        </a>
+    </div>
+
     <header>
-        <div class="logo">LEGEND CP ⚡️</div>
-        <div><a href="https://rubika.ir/AMIR_shop_KANAL" target="_blank" style="color: var(--primary-color); text-decoration: none; font-weight: bold;">کانال روبیکا</a></div>
+        <h1>LEGEND CP</h1>
+        <p>سریع‌ترین و مطمئن‌ترین منبع سی‌پی کالاف دیوتی</p>
     </header>
 
-    <section class="hero">
-        <h1>بزرگترین مرکز فروش سی‌پی قانونی</h1>
-        <p>خرید امن و سریع با تضمین کیفیت</p>
-    </section>
-
-    <div class="features">
-        <div class="feature-box">✅ واریز سریع</div>
-        <div class="feature-box">✅ امنیت ۱۰۰٪</div>
-        <div class="feature-box">✅ پشتیبانی دائمی</div>
-    </div>
-
-    <h2 class="section-title">🛒 بسته‌های استاندارد سی‌پی</h2>
-    <div class="product-grid">
-        <div class="card"><h3>80 CP</h3><div class="price">265,440 تومان</div><a href="https://rubika.ir/AMIR_shop_KANAL" class="buy-btn" target="_blank">ورود به کانال و خرید</a></div>
-        <div class="card"><h3>160 CP</h3><div class="price">528,000 تومان</div><a href="https://rubika.ir/AMIR_shop_KANAL" class="buy-btn" target="_blank">ورود به کانال و خرید</a></div>
-        <div class="card"><h3>240 CP</h3><div class="price">796,620 تومان</div><a href="https://rubika.ir/AMIR_shop_KANAL" class="buy-btn" target="_blank">ورود به کانال و خرید</a></div>
-        <div class="card"><h3>320 CP</h3><div class="price">1,062,168 تومان</div><a href="https://rubika.ir/AMIR_shop_KANAL" class="buy-btn" target="_blank">ورود به کانال و خرید</a></div>
-        <div class="card"><h3>420 CP</h3><div class="price">1,320,000 تومان</div><a href="https://rubika.ir/AMIR_shop_KANAL" class="buy-btn" target="_blank">ورود به کانال و خرید</a></div>
-        <div class="card"><h3>580 CP</h3><div class="price">1,853,000 تومان</div><a href="https://rubika.ir/AMIR_shop_KANAL" class="buy-btn" target="_blank">ورود به کانال و خرید</a></div>
-        <div class="card"><h3>880 CP</h3><div class="price">2,785,000 تومان</div><a href="https://rubika.ir/AMIR_shop_KANAL" class="buy-btn" target="_blank">ورود به کانال و خرید</a></div>
-        <div class="card"><h3>1040 CP</h3><div class="price">3,323,000 تومان</div><a href="https://rubika.ir/AMIR_shop_KANAL" class="buy-btn" target="_blank">ورود به کانال و خرید</a></div>
-        <div class="card"><h3>1300 CP</h3><div class="price">4,099,000 تومان</div><a href="https://rubika.ir/AMIR_shop_KANAL" class="buy-btn" target="_blank">ورود به کانال و خرید</a></div>
-        <div class="card"><h3>1760 CP</h3><div class="price">5,568,000 تومان</div><a href="https://rubika.ir/AMIR_shop_KANAL" class="buy-btn" target="_blank">ورود به کانال و خرید</a></div>
-        <div class="card"><h3>2400 CP</h3><div class="price">5,564,000 تومان</div><a href="https://rubika.ir/AMIR_shop_KANAL" class="buy-btn" target="_blank">ورود به کانال و خرید</a></div>
-        <div class="card"><h3>3280 CP</h3><div class="price">8,433,000 تومان</div><a href="https://rubika.ir/AMIR_shop_KANAL" class="buy-btn" target="_blank">ورود به کانال و خرید</a></div>
-        <div class="card"><h3>4800 CP</h3><div class="price">11,547,000 تومان</div><a href="https://rubika.ir/AMIR_shop_KANAL" class="buy-btn" target="_blank">ورود به کانال و خرید</a></div>
-        <div class="card"><h3>5000 CP</h3><div class="price">11,998,000 تومان</div><a href="https://rubika.ir/AMIR_shop_KANAL" class="buy-btn" target="_blank">ورود به کانال و خرید</a></div>
-        <div class="card"><h3>5680 CP</h3><div class="price">13,526,000 تومان</div><a href="https://rubika.ir/AMIR_shop_KANAL" class="buy-btn" target="_blank">ورود به کانال و خرید</a></div>
-        <div class="card"><h3>7200 CP</h3><div class="price">16,472,000 تومان</div><a href="https://rubika.ir/AMIR_shop_KANAL" class="buy-btn" target="_blank">ورود به کانال و خرید</a></div>
-        <div class="card"><h3>8000 CP</h3><div class="price">18,800,000 تومان</div><a href="https://rubika.ir/AMIR_shop_KANAL" class="buy-btn" target="_blank">ورود به کانال و خرید</a></div>
-        <div class="card"><h3>9600 CP</h3><div class="price">21,478,000 تومان</div><a href="https://rubika.ir/AMIR_shop_KANAL" class="buy-btn" target="_blank">ورود به کانال و خرید</a></div>
-        <div class="card"><h3>10000 CP</h3><div class="price">24,320,000 تومان</div><a href="https://rubika.ir/AMIR_shop_KANAL" class="buy-btn" target="_blank">ورود به کانال و خرید</a></div>
-        <div class="card"><h3>12000 CP</h3><div class="price">27,422,000 تومان</div><a href="https://rubika.ir/AMIR_shop_KANAL" class="buy-btn" target="_blank">ورود به کانال و خرید</a></div>
-        <div class="card"><h3>14400 CP</h3><div class="price">32,740,000 تومان</div><a href="https://rubika.ir/AMIR_shop_KANAL" class="buy-btn" target="_blank">ورود به کانال و خرید</a></div>
-        <div class="card"><h3>16800 CP</h3><div class="price">37,580,000 تومان</div><a href="https://rubika.ir/AMIR_shop_KANAL" class="buy-btn" target="_blank">ورود به کانال و خرید</a></div>
-        <div class="card"><h3>19200 CP</h3><div class="price">43,550,000 تومان</div><a href="https://rubika.ir/AMIR_shop_KANAL" class="buy-btn" target="_blank">ورود به کانال و خرید</a></div>
-    </div>
-
-    <h2 class="section-title">🔥 بسته‌های ویژه دوبل</h2>
-    <div class="product-grid">
-        <div class="card"><h3>80 + 80 (فوری)</h3><div class="price">294,000 تومان</div><a href="https://rubika.ir/AMIR_shop_KANAL" class="buy-btn" target="_blank">ورود به کانال و خرید</a></div>
-        <div class="card"><h3>400 + 400 (فوری)</h3><div class="price">1,878,000 تومان</div><a href="https://rubika.ir/AMIR_shop_KANAL" class="buy-btn" target="_blank">ورود به کانال و خرید</a></div>
-        <div class="card"><h3>800 + 800 (فوری)</h3><div class="price">3,138,000 تومان</div><a href="https://rubika.ir/AMIR_shop_KANAL" class="buy-btn" target="_blank">ورود به کانال و خرید</a></div>
-        <div class="card"><h3>2k + 2k (فوری)</h3><div class="price">7,840,000 تومان</div><a href="https://rubika.ir/AMIR_shop_KANAL" class="buy-btn" target="_blank">ورود به کانال و خرید</a></div>
-        <div class="card"><h3>4k + 4k (فوری)</h3><div class="price">15,680,000 تومان</div><a href="https://rubika.ir/AMIR_shop_KANAL" class="buy-btn" target="_blank">ورود به کانال و خرید</a></div>
-        <div class="card"><h3>8k + 8k (فوری)</h3><div class="price">31,260,000 تومان</div><a href="https://rubika.ir/AMIR_shop_KANAL" class="buy-btn" target="_blank">ورود به کانال و خرید</a></div>
+    <div class="container">
         
-        <div class="card"><h3>800 + 800 (زمان‌بر)</h3><div class="price">2,000,000 تومان</div><a href="https://rubika.ir/AMIR_shop_KANAL" class="buy-btn" target="_blank">ورود به کانال و خرید</a></div>
-        <div class="card"><h3>2k + 2k (زمان‌بر)</h3><div class="price">4,920,000 تومان</div><a href="https://rubika.ir/AMIR_shop_KANAL" class="buy-btn" target="_blank">ورود به کانال و خرید</a></div>
-        <div class="card"><h3>4k + 4k (زمان‌بر)</h3><div class="price">8,400,000 تومان</div><a href="https://rubika.ir/AMIR_shop_KANAL" class="buy-btn" target="_blank">ورود به کانال و خرید</a></div>
-        <div class="card"><h3>8k + 8k (زمان‌بر)</h3><div class="price">15,120,000 تومان</div><a href="https://rubika.ir/AMIR_shop_KANAL" class="buy-btn" target="_blank">ورود به کانال و خرید</a></div>
+        <!-- بسته‌های استاندارد CP -->
+        <details>
+            <summary>📦 بسته‌های استاندارد CP</summary>
+            <div class="product-grid">
+                <div class="product-card"><span class="cp-amount">80 CP</span><span class="price">267,680 تومان</span></div>
+                <div class="product-card"><span class="cp-amount">160 CP</span><span class="price">542,080 تومان</span></div>
+                <div class="product-card"><span class="cp-amount">240 CP</span><span class="price">810,880 تومان</span></div>
+                <div class="product-card"><span class="cp-amount">320 CP</span><span class="price">1,083,040 تومان</span></div>
+                <div class="product-card"><span class="cp-amount">420 CP</span><span class="price">1,415,680 تومان</span></div>
+                <div class="product-card"><span class="cp-amount">580 CP</span><span class="price">2,035,040 تومان</span></div>
+                <div class="product-card"><span class="cp-amount">880 CP</span><span class="price">3,129,280 تومان</span></div>
+                <div class="product-card"><span class="cp-amount">1040 CP</span><span class="price">3,683,680 تومان</span></div>
+                <div class="product-card"><span class="cp-amount">1300 CP</span><span class="price">4,947,040 تومان</span></div>
+                <div class="product-card"><span class="cp-amount">1760 CP</span><span class="price">5,985,280 تومان</span></div>
+                <div class="product-card"><span class="cp-amount">2400 CP</span><span class="price">7,144,480 تومان</span></div>
+                <div class="product-card"><span class="cp-amount">3280 CP</span><span class="price">10,101,280 تومان</span></div>
+                <div class="product-card"><span class="cp-amount">4800 CP</span><span class="price">13,797,280 تومان</span></div>
+                <div class="product-card"><span class="cp-amount">5000 CP</span><span class="price">13,993,280 تومان</span></div>
+                <div class="product-card"><span class="cp-amount">5680 CP</span><span class="price">16,087,680 تومان</span></div>
+                <div class="product-card"><span class="cp-amount">7200 CP</span><span class="price">19,990,880 تومان</span></div>
+                <div class="product-card"><span class="cp-amount">8000 CP</span><span class="price">22,695,680 تومان</span></div>
+                <div class="product-card"><span class="cp-amount">9600 CP</span><span class="price">26,458,880 تومان</span></div>
+                <div class="product-card"><span class="cp-amount">12000 CP</span><span class="price">33,162,080 تومان</span></div>
+                <div class="product-card"><span class="cp-amount">14400 CP</span><span class="price">39,747,680 تومان</span></div>
+                <div class="product-card"><span class="cp-amount">16800 CP</span><span class="price">45,218,880 تومان</span></div>
+                <div class="product-card"><span class="cp-amount">19200 CP</span><span class="price">51,653,280 تومان</span></div>
+            </div>
+        </details>
+
+        <!-- بسته‌های دوبل (فوری) -->
+        <details>
+            <summary>⚡ سی‌پی‌های دوبل (فوری)</summary>
+            <div class="product-grid">
+                <div class="product-card"><span class="cp-amount">80 + 80 CP</span><span class="price">276,640 تومان</span></div>
+                <div class="product-card"><span class="cp-amount">400 + 400 CP</span><span class="price">1,415,680 تومان</span></div>
+                <div class="product-card"><span class="cp-amount">800 + 800 CP</span><span class="price">3,289,440 تومان</span></div>
+                <div class="product-card"><span class="cp-amount">2000 + 2000 CP</span><span class="price">7,144,480 تومان</span></div>
+                <div class="product-card"><span class="cp-amount">4000 + 4000 CP</span><span class="price">14,702,240 تومان</span></div>
+                <div class="product-card"><span class="cp-amount">8000 + 8000 CP</span><span class="price">29,566,880 تومان</span></div>
+                <div class="product-card"><span class="cp-amount">تمام پک‌های دوبل</span><span class="price">56,351,680 تومان</span></div>
+            </div>
+        </details>
+
     </div>
 
-    <div class="payment-section">
-        <h3>💳 روش پرداخت کارت به کارت</h3>
-        <p>مبلغ را به شماره کارت زیر واریز کرده و اسکرین‌شات رسید را در کانال روبیکا بفرستید:</p>
-        <div class="card-number">6219861854108437</div>
-        <p style="font-size: 14px; color: #888;">به نام: امیرعلی جباری</p>
-        <br>
-        <a href="https://rubika.ir/AMIR_shop_KANAL" class="buy-btn" style="max-width: 250px; margin: 0 auto;" target="_blank">ارسال رسید به کانال روبیکا</a>
-    </div>
-
+    <!-- بخش پرداخت و ارتباطات در پایین سایت -->
     <footer>
-        <p>کانال روبیکا: @AMIR_shop_KANAL</p>
-        <p>Legend CP &copy; 2026</p>
+        <div class="payment-info">
+            <p>شماره کارت جهت واریز وجه:</p>
+            <span class="card-number">6219 8618 5410 8437</span>
+            <p>به نام: <span class="account-name">امیرعلی جباری</span></p>
+        </div>
+        <p style="margin-top: 20px;">کانال روبیکا: <a href="https://rubika.ir/AMIR_shop_KANAL" target="_blank" style="color: var(--primary-blue); text-decoration: none;">@AMIR_shop_KANAL</a></p>
     </footer>
-<!-- دکمه تلگرام برای دیده شدن در انتهای صفحه -->
-<div style="text-align: center; margin: 20px 0;">
-    <a class="btn-telegram" href="https://t.me/آیدی_کانال_تلگرامت" target="_blank">
-      🚀 عضویت در کانال تلگرام و دریافت تخفیف
-    </a>
-</div>
-    
+
 </body>
 </html>
