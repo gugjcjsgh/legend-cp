@@ -8,9 +8,8 @@
         :root {
             --primary-blue: #00d4ff;
             --primary-purple: #bc13fe;
-            --accent-orange: #ff8c00;
             --dark-bg: #050505;
-            --card-bg: #111111;
+            --card-bg: rgba(20, 20, 20, 0.9);
             --text-color: #e0e0e0;
         }
 
@@ -21,63 +20,65 @@
             margin: 0;
             padding: 0;
             overflow-x: hidden;
-            /* پس‌زمینه با طرح شبکه‌ای گیمینگ */
             background-image: 
-                linear-gradient(rgba(0, 212, 255, 0.05) 1px, transparent 1px),
-                linear-gradient(90deg, rgba(0, 212, 255, 0.05) 1px, transparent 1px);
-            background-size: 30px 30px;
+                linear-gradient(rgba(0, 212, 255, 0.03) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(0, 212, 255, 0.03) 1px, transparent 1px);
+            background-size: 40px 40px;
         }
 
-        /* بنر تلگرام نئونی */
+        /* بنر مستطیلی گیمینگ بالا */
         .promo-banner {
-            width: 100%;
-            background: #000;
-            border-bottom: 2px solid var(--primary-blue);
-            box-shadow: 0 5px 20px rgba(0, 212, 255, 0.3);
-            padding: 10px 0;
+            width: 90%;
+            max-width: 1100px;
+            margin: 25px auto;
+            background: linear-gradient(135deg, rgba(0, 212, 255, 0.1), rgba(188, 19, 254, 0.1));
+            border: 2px solid var(--primary-blue);
+            border-radius: 8px;
+            box-shadow: 0 0 25px rgba(0, 212, 255, 0.3);
+            position: relative;
+            overflow: hidden;
         }
 
         .promo-link {
             text-decoration: none;
             display: block;
+            padding: 16px;
             text-align: center;
         }
 
         .promo-text {
-            font-size: 1.1rem;
+            font-size: 1.2rem;
             font-weight: bold;
             color: #fff;
             text-shadow: 0 0 10px var(--primary-purple), 0 0 20px var(--primary-blue);
-            animation: pulse 2s infinite;
+            letter-spacing: 0.5px;
         }
 
-        @keyframes pulse {
-            0% { opacity: 0.8; transform: scale(1); }
-            50% { opacity: 1; transform: scale(1.02); }
-            100% { opacity: 0.8; transform: scale(1); }
-        }
-
+        /* هدر و لوگو */
         header {
             text-align: center;
-            padding: 40px 20px;
-            background: radial-gradient(circle, rgba(188, 19, 254, 0.1) 0%, transparent 70%);
+            padding: 40px 20px 20px 20px;
         }
 
         h1 {
-            font-size: 3.5rem;
+            font-size: 4rem;
             margin: 0;
-            letter-spacing: 3px;
-            background: linear-gradient(to right, var(--primary-blue), var(--primary-purple));
+            font-style: italic;
+            font-weight: 900;
+            background: linear-gradient(135deg, var(--primary-blue) 0%, var(--primary-purple) 100%);
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
-            filter: drop-shadow(0 0 10px rgba(0, 212, 255, 0.5));
+            filter: drop-shadow(0 0 15px rgba(0, 212, 255, 0.6));
+            letter-spacing: -1px;
         }
 
         .subtitle {
+            display: block;
+            margin-top: 12px;
             color: var(--primary-blue);
-            font-size: 0.9rem;
-            letter-spacing: 1px;
-            text-transform: uppercase;
+            font-size: 1.1rem;
+            font-weight: bold;
+            letter-spacing: 0.5px;
         }
 
         .container {
@@ -86,81 +87,75 @@
             margin: 0 auto;
         }
 
-        /* استایل آکاردئون */
+        /* آکاردئون محصولات */
         details {
             background: var(--card-bg);
-            margin-bottom: 20px;
-            border-radius: 15px;
+            margin-bottom: 25px;
+            border-radius: 12px;
             border: 1px solid #333;
-            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.6);
+            backdrop-filter: blur(10px);
+        }
+
+        details[open] {
+            border-color: var(--primary-blue);
+            box-shadow: 0 0 20px rgba(0, 212, 255, 0.2);
         }
 
         summary {
-            padding: 25px;
-            font-size: 1.4rem;
+            padding: 22px;
+            font-size: 1.3rem;
             font-weight: bold;
             cursor: pointer;
             list-style: none;
             color: var(--primary-blue);
             outline: none;
             transition: 0.3s;
+            border-radius: 12px;
         }
 
         summary:hover {
-            background: #1a1a1a;
+            background: rgba(255, 255, 255, 0.05);
             color: var(--primary-purple);
         }
 
         summary::after {
-            content: ' ⚡';
+            content: ' ▼';
             float: left;
+            font-size: 0.8rem;
         }
 
-        /* شبکه محصولات گیمینگ */
+        /* شبکه محصولات */
         .product-grid {
             display: grid;
             grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
             gap: 20px;
             padding: 25px;
-            background: rgba(0, 0, 0, 0.3);
+            background: rgba(0, 0, 0, 0.2);
         }
 
         .product-card {
-            background: #1a1a1a;
+            background: #151515;
             padding: 20px;
-            border-radius: 12px;
+            border-radius: 10px;
             text-align: center;
             border: 1px solid #333;
-            text-decoration: none; /* حذف خط زیر لینک */
+            text-decoration: none;
             color: white;
             display: block;
             transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
             position: relative;
-            overflow: hidden;
-        }
-
-        .product-card::before {
-            content: '';
-            position: absolute;
-            top: 0; left: 0; width: 100%; height: 100%;
-            background: linear-gradient(45deg, transparent, rgba(0, 212, 255, 0.05), transparent);
-            transform: translateX(-100%);
-            transition: 0.5s;
-        }
-
-        .product-card:hover::before {
-            transform: translateX(100%);
         }
 
         .product-card:hover {
-            transform: scale(1.05);
-            border-color: var(--primary-blue);
-            box-shadow: 0 0 20px rgba(0, 212, 255, 0.4);
+            transform: translateY(-5px) scale(1.03);
+            border-color: var(--primary-purple);
+            box-shadow: 0 0 20px rgba(188, 19, 254, 0.4);
         }
 
         .cp-amount {
             display: block;
-            font-size: 1.2rem;
+            font-size: 1.15rem;
             font-weight: bold;
             color: var(--primary-blue);
             margin-bottom: 8px;
@@ -169,68 +164,81 @@
         .price {
             display: block;
             font-size: 0.9rem;
-            color: #aaa;
+            color: #b0b0b0;
         }
 
-        /* فوتر و اطلاعات پرداخت */
+        /* فوتر و باکس اخبار پایین سایت */
         footer {
             width: 100%;
             background: #000;
             padding: 50px 20px;
             margin-top: 60px;
             text-align: center;
-            border-top: 3px solid var(--primary-purple);
+            border-top: 2px solid var(--primary-purple);
+        }
+
+        .news-box {
+            max-width: 800px;
+            margin: 0 auto 40px auto;
+            background: rgba(15, 15, 15, 0.9);
+            border: 1px solid var(--primary-blue);
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 0 20px rgba(0, 212, 255, 0.15);
+        }
+
+        .news-box p {
+            font-size: 1rem;
+            line-height: 1.8;
+            color: #ddd;
+            margin-bottom: 20px;
+        }
+
+        .news-links a {
+            display: inline-block;
+            margin: 0 10px;
+            padding: 10px 20px;
+            background: linear-gradient(135deg, var(--primary-blue), var(--primary-purple));
+            color: #fff;
+            text-decoration: none;
+            border-radius: 6px;
+            font-weight: bold;
+            box-shadow: 0 0 10px rgba(0,212,255,0.3);
+            transition: 0.3s;
+        }
+
+        .news-links a:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 15px var(--primary-purple);
         }
 
         .payment-box {
             display: inline-block;
             background: #0a0a0a;
-            padding: 30px;
-            border-radius: 20px;
-            border: 1px solid #222;
-            box-shadow: 0 0 30px rgba(188, 19, 254, 0.1);
-        }
-
-        .card-title {
-            color: var(--primary-blue);
-            margin-bottom: 15px;
-            font-size: 1.1rem;
+            padding: 25px 40px;
+            border-radius: 15px;
+            border: 1px dashed var(--primary-blue);
+            margin-bottom: 20px;
         }
 
         .card-number {
-            font-size: 1.6rem;
-            letter-spacing: 3px;
+            font-size: 1.5rem;
+            letter-spacing: 2px;
             color: #fff;
             display: block;
-            margin: 15px 0;
-            font-family: 'Courier New', Courier, monospace;
+            margin: 10px 0;
+            font-family: monospace;
         }
 
         .owner-name {
             color: var(--primary-purple);
             font-weight: bold;
-            font-size: 1.2rem;
-        }
-
-        .footer-links {
-            margin-top: 30px;
-        }
-
-        .footer-links a {
-            color: #888;
-            text-decoration: none;
-            margin: 0 10px;
-            transition: 0.3s;
-        }
-
-        .footer-links a:hover {
-            color: var(--primary-blue);
         }
     </style>
 </head>
 <body>
 
-    <!-- بنر تلگرام -->
+    <!-- بنر مستطیلی گیمینگ بالا -->
     <div class="promo-banner">
         <a href="https://t.me/LegendCP_Shop" target="_blank" class="promo-link">
             <span class="promo-text">🎁 تخفیف شانسی با ورود به کانال تلگرام</span>
@@ -239,7 +247,7 @@
 
     <header>
         <h1>LEGEND CP</h1>
-        <div class="subtitle">PREMIUM CODM SERVICES</div>
+        <span class="subtitle">خدمات ویژه و حرفه‌ای کالاف دیوتی موبایل</span>
     </header>
 
     <div class="container">
@@ -248,7 +256,6 @@
         <details>
             <summary>📦 بسته‌های استاندارد CP</summary>
             <div class="product-grid">
-                <!-- لینک‌ها مستقیماً به روبیکا هدایت می‌کنند -->
                 <a href="https://rubika.ir/AMIR_shop_KANAL" target="_blank" class="product-card"><span class="cp-amount">80 CP</span><span class="price">267,680 تومان</span></a>
                 <a href="https://rubika.ir/AMIR_shop_KANAL" target="_blank" class="product-card"><span class="cp-amount">160 CP</span><span class="price">542,080 تومان</span></a>
                 <a href="https://rubika.ir/AMIR_shop_KANAL" target="_blank" class="product-card"><span class="cp-amount">240 CP</span><span class="price">810,880 تومان</span></a>
@@ -290,21 +297,23 @@
 
     </div>
 
+    <!-- فوتر و باکس اخبار در پایین سایت -->
     <footer>
+        <div class="news-box">
+            <p>برای باخبر شدن از تخفیفات سی‌پی، به‌روزرسانی‌های سایت و اخبار کالاف، به کانال تلگرام و روبیکا سر بزنید.</p>
+            <div class="news-links">
+                <a href="https://t.me/LegendCP_Shop" target="_blank">کانال تلگرام</a>
+                <a href="https://rubika.ir/AMIR_shop_KANAL" target="_blank">کانال روبیکا</a>
+            </div>
+        </div>
+
         <div class="payment-box">
-            <div class="card-title">💳 اطلاعات واریز وجه</div>
+            <p style="color: var(--primary-blue); margin: 0 0 10px 0;">شماره کارت جهت واریز وجه:</p>
             <span class="card-number">6219861854108437</span>
-            <div class="owner-name">امیرعلی جباری</div>
+            <p style="margin: 10px 0 0 0;">به نام: <span class="owner-name">امیرعلی جباری</span></p>
         </div>
-        
-        <div class="footer-links">
-            <a href="https://t.me/LegendCP_Shop" target="_blank">Telegram</a>
-            <span>|</span>
-            <a href="https://rubika.ir/AMIR_shop_KANAL" target="_blank">Rubika</a>
-        </div>
-        <p style="font-size: 0.7rem; color: #444; margin-top: 30px;">&copy; 2026 Legend CP. All Rights Reserved.</p>
     </footer>
 
 </body>
-                    </html>
+                                                                                                     </html>
                     
